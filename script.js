@@ -150,3 +150,102 @@ document.addEventListener("DOMContentLoaded", function () {
     });
 
 });
+
+/* ==========================================
+   CLAPK 3D SERVICE ORBIT ANIMATION
+========================================== */
+
+(function () {
+
+    function initClapkOrbit() {
+
+        const orbit = document.querySelector(
+            ".clapk-service-orbit"
+        );
+
+        if (!orbit) return;
+
+        const cards = orbit.querySelectorAll(
+            ".clapk-orbit-card"
+        );
+
+        if (!cards.length) return;
+
+        const reducedMotion = window.matchMedia(
+            "(prefers-reduced-motion: reduce)"
+        );
+
+        const duration = 15000;
+
+        function animate(time) {
+
+            if (
+                !reducedMotion.matches &&
+                orbit.offsetWidth > 0
+            ) {
+
+                const radiusX = Math.min(
+                    120,
+                    orbit.offsetWidth * 0.40
+                );
+
+                const radiusY = 48;
+
+                cards.forEach((card, index) => {
+
+                    const angle =
+                        (time / duration) * Math.PI * 2 +
+                        (index / cards.length) * Math.PI * 2;
+
+                    const depth = Math.sin(angle);
+
+                    const x = Math.cos(angle) * radiusX;
+
+                    const y =
+                        depth * radiusY - x * 0.22;
+
+                    const scale =
+                        0.83 + depth * 0.17;
+
+                    card.style.transform = `
+                        translate(-50%, -50%)
+                        translate(${x}px, ${y}px)
+                        scale(${scale})
+                    `;
+
+                    /* Front and back movement */
+
+                    card.style.zIndex =
+                        depth > 0 ? 20 : 2;
+
+                    /* Depth-based visibility */
+
+                    card.style.opacity =
+                        0.78 + (depth + 1) * 0.11;
+
+                });
+
+            }
+
+            requestAnimationFrame(animate);
+
+        }
+
+        requestAnimationFrame(animate);
+
+    }
+
+    if (document.readyState === "loading") {
+
+        document.addEventListener(
+            "DOMContentLoaded",
+            initClapkOrbit
+        );
+
+    } else {
+
+        initClapkOrbit();
+
+    }
+
+})();

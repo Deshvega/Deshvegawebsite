@@ -3088,3 +3088,881 @@ h2{
     }
 
 }
+/* ==========================================
+   PREMIUM CLAPK PRODUCT SHOWCASE
+========================================== */
+
+#hero.hero-section {
+    height: auto;
+    min-height: 100vh;
+    padding-top: 150px;
+    padding-bottom: 60px;
+}
+
+#hero > .container {
+    position: relative;
+    z-index: 2;
+}
+
+#hero .hero-title {
+    font-size: clamp(42px, 5.5vw, 86px);
+    line-height: 1.08;
+    max-width: 1100px;
+}
+
+#hero .hero-text {
+    max-width: 800px;
+}
+
+/* Main Banner */
+
+.clapk-banner {
+    position: relative;
+    isolation: isolate;
+
+    display: grid;
+    grid-template-columns: 180px minmax(0, 1fr) 210px auto;
+    align-items: center;
+    gap: 26px;
+
+    margin-top: 80px;
+    margin-bottom: 65px;
+    padding: 28px;
+
+    min-height: 220px;
+
+    background: linear-gradient(
+        115deg,
+        #ffffff 0%,
+        #f7f5ff 45%,
+        #e8e2ff 100%
+    );
+
+    border: 2px solid rgba(255,255,255,0.95);
+    border-radius: 28px;
+
+    box-shadow:
+        0 20px 45px rgba(91, 63, 210, 0.12),
+        0 0 0 1px rgba(124, 58, 237, 0.1);
+
+    overflow: visible;
+    text-align: left;
+}
+
+/* Decorative Background Waves */
+
+.clapk-wave {
+    position: absolute;
+    inset: 0;
+    border-radius: inherit;
+    overflow: hidden;
+    z-index: -1;
+    pointer-events: none;
+}
+
+.clapk-wave::before {
+    content: "";
+    position: absolute;
+
+    width: 75%;
+    height: 220%;
+
+    right: -10%;
+    bottom: -170%;
+
+    border-radius: 45%;
+
+    background: linear-gradient(
+        120deg,
+        #ddd6fe,
+        #a78bfa,
+        #ede9fe
+    );
+
+    transform: rotate(-18deg);
+    opacity: 0.55;
+}
+
+.clapk-wave::after {
+    content: "";
+    position: absolute;
+
+    width: 65%;
+    height: 180%;
+
+    right: -5%;
+    bottom: -135%;
+
+    background: linear-gradient(
+        120deg,
+        #c4b5fd,
+        #ede9fe
+    );
+
+    border-radius: 45%;
+    transform: rotate(15deg);
+    opacity: 0.5;
+}
+
+/* Original ClapK Logo */
+
+.clapk-brand {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 14px;
+
+    padding-right: 20px;
+    border-right: 1px solid #d8cff7;
+}
+
+.clapk-label {
+    font-size: 10px;
+    font-weight: 800;
+    letter-spacing: 0.4px;
+
+    color: #6332d6;
+    background: #ede9fe;
+
+    padding: 7px 10px;
+    border-radius: 30px;
+
+    white-space: nowrap;
+}
+
+.clapk-logo {
+    display: block;
+    width: 150px;
+    height: 150px;
+
+    object-fit: contain;
+    border-radius: 16px;
+
+    box-shadow: 0 8px 20px rgba(91,63,210,0.15);
+
+    filter: none;
+    opacity: 1;
+    mix-blend-mode: normal;
+}
+
+/* Product Content */
+
+.clapk-description h2 {
+    color: #081f4d;
+    font-size: clamp(23px, 2vw, 32px);
+    font-weight: 800;
+    line-height: 1.25;
+
+    margin: 0 0 12px;
+}
+
+.clapk-highlight {
+    background: linear-gradient(
+        90deg,
+        #7c3aed,
+        #d946ef
+    );
+
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+}
+
+.clapk-description p {
+    font-size: 15px;
+    line-height: 1.65;
+    color: #475569;
+    margin: 0;
+}
+
+/* Service Categories */
+
+.clapk-categories {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 18px;
+    margin-top: 20px;
+}
+
+.clapk-category {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 6px;
+
+    font-size: 11px;
+    font-weight: 600;
+    color: #334155;
+}
+
+.clapk-category i {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    width: 46px;
+    height: 38px;
+
+    background: linear-gradient(
+        135deg,
+        #ede9fe,
+        #ddd6fe
+    );
+
+    color: #6d28d9;
+    font-size: 17px;
+    border-radius: 12px;
+
+    transition: transform 0.3s ease;
+}
+
+.clapk-category:hover i {
+    transform: translateY(-4px);
+}
+
+/* Phone Showcase */
+
+.clapk-phone-area {
+    position: relative;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    height: 200px;
+    z-index: 2;
+    overflow: visible;
+}
+
+.clapk-phone-glow {
+    position: absolute;
+
+    width: 260px;
+    height: 260px;
+
+    background: radial-gradient(
+        circle,
+        rgba(124,58,237,0.35),
+        transparent 70%
+    );
+
+    pointer-events: none;
+}
+
+/* Glowing Circular Platform */
+
+.clapk-platform {
+    position: absolute;
+
+    width: 190px;
+    height: 45px;
+
+    bottom: -30px;
+    left: 50%;
+
+    transform: translateX(-50%);
+
+    border-radius: 50%;
+
+    background: linear-gradient(
+        180deg,
+        #ddd6fe,
+        #8b5cf6
+    );
+
+    border: 3px solid #f5f3ff;
+
+    box-shadow:
+        0 10px 0 #a78bfa,
+        0 20px 30px rgba(124,58,237,0.3),
+        inset 0 0 15px #ffffff;
+}
+
+/* Premium Smartphone */
+
+.clapk-phone {
+    position: absolute;
+
+    width: 145px;
+    height: 270px;
+
+    bottom: -5px;
+    padding: 5px;
+
+    background: linear-gradient(
+        135deg,
+        #475569,
+        #0f172a,
+        #1e293b
+    );
+
+    border: 2px solid #64748b;
+    border-radius: 27px;
+
+    transform: rotate(12deg);
+
+    box-shadow:
+        10px 15px 25px rgba(15,23,42,0.3),
+        inset 0 0 3px #ffffff;
+
+    overflow: hidden;
+    z-index: 3;
+
+    transition: transform 0.5s ease;
+}
+
+.clapk-phone:hover {
+    transform: translateY(-8px) rotate(8deg);
+}
+
+.clapk-phone-camera {
+    position: absolute;
+
+    top: 12px;
+    left: 50%;
+
+    width: 44px;
+    height: 11px;
+
+    background: #111827;
+    border-radius: 20px;
+
+    transform: translateX(-50%);
+    z-index: 5;
+}
+
+/* Full Phone Screen */
+
+.clapk-phone-screen {
+    position: relative;
+
+    width: 100%;
+    height: 100%;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    background: linear-gradient(
+        145deg,
+        #b9cce6,
+        #fff0e4,
+        #efb4c1
+    );
+
+    border-radius: 20px;
+    overflow: hidden;
+}
+
+.clapk-phone-screen img {
+    display: block;
+
+    width: 100%;
+    height: auto;
+
+    object-fit: contain;
+
+    filter: none;
+    opacity: 1;
+    mix-blend-mode: normal;
+}
+
+/* Glowing Orbital Ring */
+
+.clapk-orbit {
+    position: absolute;
+
+    width: 225px;
+    height: 80px;
+
+    top: 50%;
+    left: 50%;
+
+    transform:
+        translate(-50%, -50%)
+        rotate(-25deg);
+
+    border: 2px solid rgba(255,255,255,0.95);
+    border-top-color: rgba(167,139,250,0.3);
+
+    border-radius: 50%;
+
+    box-shadow:
+        0 0 12px #c084fc,
+        0 0 22px rgba(167,139,250,0.5);
+
+    z-index: 4;
+    pointer-events: none;
+}
+
+/* Coming Soon */
+
+.clapk-action {
+    position: relative;
+    z-index: 5;
+}
+
+.clapk-coming-soon {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 15px;
+
+    padding: 15px 22px;
+
+    color: #ffffff;
+    font-size: 13px;
+    font-weight: 700;
+
+    background: linear-gradient(
+        110deg,
+        #4f46e5,
+        #7c3aed
+    );
+
+    border-radius: 40px;
+
+    box-shadow:
+        0 8px 20px rgba(124,58,237,0.25);
+
+    white-space: nowrap;
+}
+
+/* Tablet */
+
+@media (max-width: 1199px) {
+
+    .clapk-banner {
+        grid-template-columns:
+            150px minmax(0, 1fr) 170px auto;
+
+        gap: 18px;
+        padding: 22px;
+    }
+
+    .clapk-logo {
+        width: 120px;
+        height: 120px;
+    }
+
+    .clapk-phone {
+        width: 120px;
+        height: 230px;
+    }
+
+    .clapk-platform {
+        width: 155px;
+    }
+
+    .clapk-orbit {
+        width: 175px;
+    }
+
+    .clapk-categories {
+        gap: 12px;
+    }
+}
+
+@media (max-width: 991px) {
+
+    .clapk-banner {
+        grid-template-columns:
+            145px minmax(0, 1fr) auto;
+
+        margin-top: 40px;
+        margin-bottom: 20px;
+    }
+
+    .clapk-phone-area {
+        display: none;
+    }
+}
+
+/* Mobile */
+
+@media (max-width: 767px) {
+
+    #hero.hero-section {
+        padding-top: 130px;
+        padding-bottom: 40px;
+    }
+
+    #hero .hero-title {
+        font-size: clamp(34px, 8vw, 48px);
+    }
+
+    .clapk-banner {
+        grid-template-columns: 1fr;
+        text-align: center;
+        gap: 22px;
+        padding: 24px;
+    }
+
+    .clapk-brand {
+        border-right: none;
+        padding-right: 0;
+    }
+
+    .clapk-logo {
+        width: 140px;
+        height: 140px;
+    }
+
+    .clapk-categories {
+        justify-content: center;
+    }
+
+    .clapk-action {
+        display: flex;
+        justify-content: center;
+    }
+}
+
+/* ==========================================
+   CLAPK 3D REVOLVING SERVICE ECOSYSTEM
+========================================== */
+
+.clapk-phone-area {
+    position: relative;
+    isolation: isolate;
+    overflow: visible;
+    height: 200px;
+}
+
+/* Remove old decorative elements */
+
+.clapk-orbit,
+.clapk-platform {
+    display: none;
+}
+
+/* Premium phone positioning */
+
+.clapk-phone {
+    z-index: 10;
+    width: 135px;
+    height: 275px;
+    top: 50%;
+    bottom: auto;
+
+    transform: translateY(-50%) rotate(10deg);
+
+    box-shadow:
+        10px 18px 35px rgba(15, 23, 42, 0.22);
+}
+
+.clapk-phone:hover {
+    transform: translateY(-53%) rotate(7deg);
+}
+
+/* Original logo protection */
+
+.clapk-phone-screen img {
+    width: 100%;
+    height: auto;
+    object-fit: contain;
+    filter: none;
+    opacity: 1;
+    mix-blend-mode: normal;
+}
+
+/* Service orbit container */
+
+.clapk-service-orbit {
+    position: absolute;
+    inset: 0;
+    pointer-events: none;
+    overflow: visible;
+}
+
+/* Individual floating service cards */
+
+.clapk-orbit-card {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+
+    display: flex;
+    align-items: center;
+    gap: 7px;
+
+    padding: 9px 12px;
+
+    background: rgba(255, 255, 255, 0.96);
+
+    border: 1px solid rgba(255, 255, 255, 0.95);
+    border-radius: 12px;
+
+    box-shadow:
+        0 6px 20px rgba(49, 35, 100, 0.12);
+
+    backdrop-filter: blur(12px);
+
+    color: #2e3f59;
+    font-size: 11px;
+    font-weight: 700;
+
+    white-space: nowrap;
+
+    will-change: transform;
+}
+
+/* Service icons */
+
+.clapk-orbit-card i {
+    font-size: 16px;
+}
+
+/* Individual service colours */
+
+.clapk-orbit-card:nth-child(1) i {
+    color: #d98ca4;
+}
+
+.clapk-orbit-card:nth-child(2) i {
+    color: #d8aa52;
+}
+
+.clapk-orbit-card:nth-child(3) i {
+    color: #8b78c9;
+}
+
+.clapk-orbit-card:nth-child(4) i {
+    color: #5b89b8;
+}
+
+.clapk-orbit-card:nth-child(5) i {
+    color: #3b8f72;
+}
+
+.clapk-orbit-card:nth-child(6) i {
+    color: #d8aa52;
+}
+
+/* Provide additional space for the animation */
+
+@media (min-width: 1200px) {
+
+    .clapk-banner {
+        grid-template-columns:
+            180px minmax(0, 1fr) 300px auto;
+    }
+
+}
+
+/* Tablet adjustments */
+
+@media (min-width: 992px) and (max-width: 1199px) {
+
+    .clapk-banner {
+        grid-template-columns:
+            145px minmax(0, 1fr) 220px auto;
+    }
+
+    .clapk-phone {
+        width: 115px;
+        height: 235px;
+    }
+
+    .clapk-orbit-card {
+        font-size: 9px;
+        padding: 7px 9px;
+    }
+
+    .clapk-orbit-card i {
+        font-size: 13px;
+    }
+
+}
+
+/* Accessibility */
+
+@media (prefers-reduced-motion: reduce) {
+
+    .clapk-service-orbit {
+        display: none;
+    }
+
+    .clapk-phone {
+        transition: none;
+    }
+
+}
+
+/* Enable Explore ClapK Button */
+
+.clapk-action {
+    position: relative;
+    z-index: 50;
+    pointer-events: auto;
+}
+
+a.clapk-coming-soon {
+    cursor: pointer;
+    pointer-events: auto;
+    text-decoration: none;
+    color: #ffffff;
+    transition: transform 0.3s ease;
+}
+
+a.clapk-coming-soon:hover {
+    color: #ffffff;
+    transform: translateY(-4px);
+    box-shadow: 0 12px 25px rgba(124, 58, 237, 0.35);
+}
+
+/* ==========================================
+   GLOBAL HORIZONTAL OVERFLOW FIX
+========================================== */
+
+html {
+    width: 100%;
+    max-width: 100%;
+    overflow-x: hidden;
+    overscroll-behavior-x: none;
+}
+
+body {
+    margin: 0;
+    width: 100%;
+    max-width: 100%;
+    overflow-x: hidden;
+    overflow-x: clip;
+}
+/* Remove rotating service labels */
+
+.clapk-service-orbit {
+    display: none !important;
+}
+
+/* DESHVEGA HERO TYPOGRAPHY */
+
+.hero-section .hero-title {
+    font-size: clamp(30px, 4vw, 58px);
+    font-weight: 800;
+    line-height: 1.18;
+    letter-spacing: -1.8px;
+    max-width: 960px;
+    margin-bottom: 24px;
+}
+
+.hero-section .hero-title span {
+    display: block;
+}
+
+.hero-section .hero-text {
+    font-size: 18px;
+    line-height: 1.75;
+    max-width: 760px;
+}
+
+/* Mobile */
+
+@media (max-width: 768px) {
+
+    .hero-section .hero-title {
+        font-size: clamp(30px, 7vw, 40px);
+        letter-spacing: -1px;
+        line-height: 1.2;
+    }
+
+    .hero-section .hero-text {
+        font-size: 16px;
+    }
+
+}
+
+/* ==========================================
+   HOMEPAGE SPACING OPTIMIZATION
+========================================== */
+
+#hero.hero-section {
+    min-height: auto;
+    padding-bottom: 40px;
+}
+
+/* Space between hero buttons and ClapK */
+
+#hero .clapk-banner {
+    margin-top: 35px;
+    margin-bottom: 0;
+}
+
+/* Remove unnecessary bottom spacing */
+
+#hero .hero-buttons {
+    margin-bottom: 0;
+}
+
+/* Reduce the gap before About section */
+
+#about.about-section {
+    padding-top: 45px;
+}
+
+/* Mobile Responsive */
+
+@media (max-width: 768px) {
+
+    #hero.hero-section {
+        padding-bottom: 25px;
+    }
+
+    #hero .clapk-banner {
+        margin-top: 28px;
+    }
+
+    #about.about-section {
+        padding-top: 30px;
+    }
+
+}
+
+/* ==========================================
+   REDUCE SECTION SPACING BY 30%
+========================================== */
+
+#about.about-section {
+    padding-bottom: 77px;
+}
+
+#innovations.innovations-section,
+#workflow.workflow-section,
+#careers.careers-section {
+    padding-top: 77px;
+    padding-bottom: 77px;
+}
+
+/* Tablet */
+
+@media (max-width: 991px) {
+
+    #about.about-section {
+        padding-bottom: 63px;
+    }
+
+    #innovations.innovations-section,
+    #workflow.workflow-section,
+    #careers.careers-section {
+        padding-top: 63px;
+        padding-bottom: 63px;
+    }
+
+}
+
+/* Mobile */
+
+@media (max-width: 768px) {
+
+    #about.about-section {
+        padding-bottom: 49px;
+    }
+
+    #innovations.innovations-section,
+    #workflow.workflow-section,
+    #careers.careers-section {
+        padding-top: 49px;
+        padding-bottom: 49px;
+    }
+
+}
